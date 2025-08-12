@@ -1,3 +1,6 @@
+# 1.0.4
+- iOS rebuild
+
 # 1.0.3
 - Fix a bug
 
